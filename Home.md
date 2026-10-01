@@ -1,0 +1,1 @@
+This wiki is dedicated to the change logs of the Python calculator created by sacidandochute.
