@@ -4,6 +4,7 @@
 ## Version Changelogs
 
 * [v1.1.1 or v1.5.6](https://github.com/sacidandochute/python-calculator/wiki/v1.1.1)
+* [v1.6.0](https://github.com/sacidandochute/python-calculator/wiki/v1.6.0)
 
 ***
 ## Informational Pages
